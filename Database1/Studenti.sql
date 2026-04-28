@@ -1,0 +1,5 @@
+CREATE TABLE [Studenti]
+(
+    [Id] INT NOT NULL PRIMARY KEY
+
+)
